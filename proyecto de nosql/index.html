@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Opcional: Importar una fuente que se parezca a Spotify -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="spotify-app">
+        <!-- Barra Lateral Izquierda (Navigation) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <!-- Aquí iría el logo de Spotify -->
+                <h1>Spotify</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Search</a></li>
+                    <li><a href="#">Playlists</a></li>
+                    <li><a href="#">Podcasts</a></li>
+                    <li><a href="#">Your Library</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Contenido Principal (Música y Widgets) -->
+        <main class="main-content">
+            <!-- Sección Superior (Header/Now Playing) -->
+            <header class="top-bar">
+                <div class="user-controls">
+                    <button>⏮️</button>
+                    <button class="play-btn">▶️</button>
+                    <button>⏭️</button>
+                </div>
+                <div class="track-info">
+                    <a href="https://www.google.com/search?q=spotify+album+art&tbm=isch" target="_blank" rel="noopener noreferrer">
+                        <img src="https://dummyimage.com/150x150/1DB954/ffffff&text=Album+Art" alt="Album Art">
+                    </a>
+                    <h2>Canción Ejemplo</h2>
+                    <p>Artista: Ejemplo Band</p>
+                </div>
+            </header>
+
+            <!-- Sección de Contenido Principal (Playlists/Discovery) -->
+            <section class="content-area">
+                <div class="card-section">
+                    <h3>Géneros musicales</h3>
+                    <div class="playlist-list">
+                        <div class="playlist-item">
+                            <a href="https://www.google.com/search?q=spotify+pop+playlist&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=Pop" alt="Playlist Pop">
+                            </a>
+                            <h4>Pop</h4>
+                        </div>
+                        <div class="playlist-item">
+                            <a href="https://www.google.com/search?q=spotify+rock+playlist&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=Rock" alt="Playlist Rock">
+                            </a>
+                            <h4>Rock</h4>
+                        </div>
+                        <div class="playlist-item">
+                            <a href="https://www.google.com/search?q=spotify+chill+playlist&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=Chill" alt="Playlist Chill">
+                            </a>
+                            <h4>Chill</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-section">
+                    <h3>Recomendados para ti</h3>
+                    <div class="recommendations">
+                        <div class="recommendation-card">
+                            <a href="https://www.google.com/search?q=spotify+house+music&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=House" alt="House Music">
+                            </a>
+                            <h4>House</h4>
+                        </div>
+                        <div class="recommendation-card">
+                            <a href="https://www.google.com/search?q=spotify+reggaeton+playlist&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=Reggaet%C3%B3n" alt="Reggaetón">
+                            </a>
+                            <h4>Reggaetón</h4>
+                        </div>
+                        <div class="recommendation-card">
+                            <a href="https://www.google.com/search?q=spotify+jazz+playlist&tbm=isch" target="_blank" rel="noopener noreferrer">
+                                <img src="https://dummyimage.com/200x200/1DB954/ffffff&text=Jazz" alt="Jazz">
+                            </a>
+                            <h4>Jazz</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Reproductor Inferior (Player Bar) -->
+        <footer class="player-bar">
+            <div class="player-controls">
+                <div class="track-info">
+                    <a href="https://www.google.com/search?q=spotify+track+art&tbm=isch" target="_blank" rel="noopener noreferrer">
+                        <img src="https://dummyimage.com/50x50/1DB954/ffffff&text=♪" alt="Track Art">
+                    </a>
+                    <p>Título de la Canción</p>
+                    <p>Artista</p>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="volume-control">
+                    🔊
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
